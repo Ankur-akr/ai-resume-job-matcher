@@ -1,0 +1,127 @@
+[
+  {
+    "id": "1",
+    "title": "Java Developer",
+    "skills": ["Java", "Spring Boot", "REST APIs", "Hibernate", "MySQL", "Microservices"]
+  },
+  {
+    "id": "2",
+    "title": "Frontend Developer",
+    "skills": ["React", "JavaScript", "HTML", "CSS", "Redux", "Tailwind CSS"]
+  },
+  {
+    "id": "3",
+    "title": "Full Stack Developer",
+    "skills": ["JavaScript", "React", "Node.js", "Express", "MongoDB", "REST APIs"]
+  },
+  {
+    "id": "4",
+    "title": "Backend Developer",
+    "skills": ["Node.js", "Express", "REST APIs", "MongoDB", "JWT", "Microservices"]
+  },
+  {
+    "id": "5",
+    "title": "Python Developer",
+    "skills": ["Python", "Django", "Flask", "REST APIs", "PostgreSQL", "Docker"]
+  },
+  {
+    "id": "6",
+    "title": "Data Scientist",
+    "skills": ["Python", "Machine Learning", "Pandas", "NumPy", "Scikit-learn", "Data Visualization"]
+  },
+  {
+    "id": "7",
+    "title": "Machine Learning Engineer",
+    "skills": ["Python", "TensorFlow", "PyTorch", "Machine Learning", "Model Deployment", "MLOps"]
+  },
+  {
+    "id": "8",
+    "title": "DevOps Engineer",
+    "skills": ["Docker", "Kubernetes", "CI/CD", "AWS", "Linux", "Terraform"]
+  },
+  {
+    "id": "9",
+    "title": "Cloud Engineer",
+    "skills": ["AWS", "Azure", "Cloud Computing", "Docker", "Kubernetes", "Networking"]
+  },
+  {
+    "id": "10",
+    "title": "Software Engineer",
+    "skills": ["Java", "Data Structures", "Algorithms", "OOP", "Git", "System Design"]
+  },
+  {
+    "id": "11",
+    "title": "Android Developer",
+    "skills": ["Java", "Kotlin", "Android SDK", "REST APIs", "SQLite", "Firebase"]
+  },
+  {
+    "id": "12",
+    "title": "iOS Developer",
+    "skills": ["Swift", "iOS Development", "Xcode", "UIKit", "REST APIs", "Core Data"]
+  },
+  {
+    "id": "13",
+    "title": "QA Engineer",
+    "skills": ["Manual Testing", "Automation Testing", "Selenium", "JUnit", "Test Cases", "Bug Tracking"]
+  },
+  {
+    "id": "14",
+    "title": "Cybersecurity Analyst",
+    "skills": ["Network Security", "Ethical Hacking", "Penetration Testing", "SIEM", "Firewalls", "Linux"]
+  },
+  {
+    "id": "15",
+    "title": "AI Engineer",
+    "skills": ["Python", "Deep Learning", "NLP", "Transformers", "TensorFlow", "LLMs"]
+  },
+  {
+    "id": "16",
+    "title": "Data Engineer",
+    "skills": ["Python", "SQL", "Apache Spark", "Hadoop", "ETL", "Airflow"]
+  },
+  {
+    "id": "17",
+    "title": "UI/UX Designer",
+    "skills": ["Figma", "Sketch", "Adobe XD", "Wireframing", "Prototyping", "User Research"]
+  },
+  {
+    "id": "18",
+    "title": "Product Manager",
+    "skills": ["Agile", "Scrum", "Jira", "Product Strategy", "Roadmap", "User Stories"]
+  },
+  {
+    "id": "19",
+    "title": "Blockchain Developer",
+    "skills": ["Solidity", "Ethereum", "Web3.js", "Smart Contracts", "Cryptography", "Golang"]
+  },
+  {
+    "id": "20",
+    "title": "Game Developer",
+    "skills": ["C++", "C#", "Unity", "Unreal Engine", "3D Mathematics", "Physics Engines"]
+  },
+  {
+    "id": "21",
+    "title": "Site Reliability Engineer (SRE)",
+    "skills": ["Linux", "Python", "Kubernetes", "Monitoring", "Prometheus", "Incident Management"]
+  },
+  {
+    "id": "22",
+    "title": "Embedded Systems Engineer",
+    "skills": ["C", "C++", "Microcontrollers", "RTOS", "ARM", "PCB Design"]
+  },
+  {
+    "id": "23",
+    "title": "AR/VR Developer",
+    "skills": ["Unity", "C#", "3D Modeling", "Oculus SDK", "ARCore", "Computer Vision"]
+  },
+  {
+    "id": "24",
+    "title": "Business Analyst",
+    "skills": ["SQL", "Tableau", "Excel", "Requirement Gathering", "Stakeholder Management", "PowerBI"]
+  },
+  {
+    "id": "25",
+    "title": "Network Engineer",
+    "skills": ["Cisco", "Routing", "Switching", "TCP/IP", "Firewalls", "BGP"]
+  }
+]
